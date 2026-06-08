@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ghost Of Cyberia — Web Developer & Cyber Security Engineer. Crafting secure, high-performance digital experiences.">
+  <meta name="keywords" content="web developer, cyber security, portfolio, penetration testing, full stack, Ghost Of Cyberia">
+  <meta name="author" content="Ghost Of Cyberia">
+  <title>Ghost Of Cyberia | Web Developer & Cyber Security Engineer</title>
+  
+  <!-- Open Graph / SEO -->
+  <meta property="og:title" content="Ghost Of Cyberia | Web Developer & Cyber Security Engineer">
+  <meta property="og:description" content="Building secure, scalable web applications and fortifying digital infrastructure against cyber threats.">
+  <meta property="og:image" content="Profile.png">
+  <meta property="og:type" content="website">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logosite.png">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- Matrix Rain Canvas -->
+  <canvas id="matrix-bg"></canvas>
+
+  <!-- Grid Overlay -->
+  <div class="grid-overlay"></div>
+
+  <!-- Scanline Effect -->
+  <div class="scanlines"></div>
+
+  <!-- ═══════════════ NAVIGATION ═══════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" style="display: flex; align-items: center;"><img src="logosite.png" alt="Ghost Of Cyberia Logo" style="height: 45px; width: auto; object-fit: contain; filter: drop-shadow(0 0 5px #00f0ff) drop-shadow(0 0 15px #00f0ff) contrast(1.2);"></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO SECTION ═══════════════ -->
+  <section id="hero">
+    <div class="hero-bg-effects">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-orb orb-3"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-terminal">
+        <span class="prompt">root@cyberia:~$</span> cat intro.txt
+      </div>
+      <p class="hero-greeting">Hello World, I'm</p>
+      <h1 class="hero-name glitch" data-text="Ghost Of Cyberia">Ghost Of Cyberia</h1>
+      <div class="hero-roles">
+        <span id="typed-text"></span><span class="cursor"></span>
+      </div>
+      <p class="hero-description">
+        Building secure, scalable web applications and fortifying digital infrastructure 
+        against cyber threats. Where code meets security.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fas fa-code"></i> View Projects
+        </a>
+        <a href="#contact" class="btn btn-secondary">
+          <i class="fas fa-shield-halved"></i> Hire Me
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ABOUT SECTION ═══════════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>About <span class="accent">Me</span></h2>
+        <p class="subtitle">// who_am_i</p>
+        <div class="line"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image-wrapper reveal-left">
+          <div class="about-image-frame">
+            <div class="about-image-placeholder">
+              <img src="Profile.png" alt="Ghost Of Cyberia Profile" style="width:100%;height:100%;object-fit:cover;border-radius:10px;">
+            </div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-box">
+              <div class="stat-number" data-target="1">0</div>
+              <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-number" data-target="9">0</div>
+              <div class="stat-label">Tech Stack</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-number" data-target="2026" data-suffix="">0</div>
+              <div class="stat-label">Graduated</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text reveal-right">
+          <h3>I'm a <span class="neon">Web Developer</span> &amp; <span class="neon">Cyber Security Engineer</span></h3>
+          <p>
+            Passionate about building robust web applications and securing digital assets. 
+            With expertise in full-stack development, and currently advancing my skills through an intensive penetration testing course. I bring 
+            a unique perspective to every project — writing code that's not just functional 
+            and beautiful, but also secure by design.
+          </p>
+          <p>
+            I am currently focused on expanding my knowledge in cyber security, learning how to identify vulnerabilities and implement security best practices. My goal is to bridge the gap between development and security, ensuring that the applications I build are resilient against modern cyber threats.
+          </p>
+          
+          <a href="Abdelrhman_Hesham_CV.pdf" download="Abdelrhman_Hesham_CV.pdf" class="btn btn-secondary" style="margin: 15px 0 25px 0; display: inline-flex; width: auto; font-size: 0.8rem; padding: 10px 20px;">
+            <i class="fas fa-download"></i> Download CV
+          </a>
+          <div class="about-tags">
+            <span class="tag"># Full Stack Dev</span>
+            <span class="tag"># Learning Pentesting</span>
+            <span class="tag"># Node.js</span>
+            <span class="tag"># Express.js</span>
+            <span class="tag"># MongoDB</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SKILLS SECTION ═══════════════ -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>My <span class="accent">Skills</span></h2>
+        <p class="subtitle">// technical_arsenal</p>
+        <div class="line"></div>
+      </div>
+
+      <div class="skills-categories">
+        <!-- Full Stack Development -->
+        <div class="skill-category reveal">
+          <div class="skill-category-header">
+            <div class="skill-category-icon">💻</div>
+            <h3>Full Stack Development</h3>
+          </div>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>HTML / CSS / JavaScript</span>
+                <span>95%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="95"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Node.js / Express.js</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>MongoDB</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="80"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>JWT / NodeMailer / REST API</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="85"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cyber Security -->
+        <div class="skill-category reveal">
+          <div class="skill-category-header">
+            <div class="skill-category-icon">🔒</div>
+            <h3>Cyber Security (Currently Learning)</h3>
+          </div>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Penetration Testing Course</span>
+                <span>50%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-width="50"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROJECTS SECTION ═══════════════ -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>My <span class="accent">Projects</span></h2>
+        <p class="subtitle">// featured_work</p>
+        <div class="line"></div>
+      </div>
+
+      <div class="projects-grid" style="max-width:700px;margin:0 auto;">
+        <!-- Project: Room I Go -->
+        <div class="project-card reveal" data-category="fullstack">
+          <div class="project-thumbnail" style="background-color: #fff;">
+            <img src="LOGO-RoomIGo.png" alt="Room I Go Logo" style="width: 60%; height: auto; object-fit: contain;">
+            <div class="project-overlay">
+              <a href="https://github.com/Abdelrhmanpuyol5" target="_blank" title="Source Code (GitHub)"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-category">Full Stack Website</span>
+            <h3>Room I Go — Hotel Booking System</h3>
+            <p>A full-stack hotel booking platform with user authentication, room browsing & reservation, interactive map integration, secure sessions, rate limiting, and robust RESTful API architecture.</p>
+            <div class="project-tech">
+              <span>HTML5 + CSS3</span>
+              <span>JavaScript ES6</span>
+              <span>Leaflet Maps</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>MongoDB + Mongoose</span>
+              <span>JWT</span>
+              <span>bcrypt</span>
+              <span>Helmet</span>
+              <span>Nodemailer</span>
+              <span>Rate Limiter</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ EDUCATION SECTION ═══════════════ -->
+  <section id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>My <span class="accent">Education</span></h2>
+        <p class="subtitle">// academic_path</p>
+        <div class="line"></div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Graduated — June 2026</span>
+            <h3>Science Valley Academy</h3>
+            <h4>🎓 Management Information System (MIS)</h4>
+            <p>Studied management information systems, focusing on the intersection of business and technology. Developed strong foundations in web development, systems analysis, and currently expanding into cyber security.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT SECTION ═══════════════ -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>Get In <span class="accent">Touch</span></h2>
+        <p class="subtitle">// initiate_connection</p>
+        <div class="line"></div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <h3>Let's <span class="neon">Connect</span></h3>
+          <p>
+            Have a project in mind or need a security assessment? 
+            I'm always open to discussing new opportunities, collaborations, 
+            or just talking about tech and security.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-item-icon">📧</div>
+              <div class="contact-item-text">
+                <h4>Email</h4>
+                <p><a href="mailto:abdelrhmanhesham2020@outlook.com" style="color: var(--text-secondary);">abdelrhmanhesham2020@outlook.com</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📱</div>
+              <div class="contact-item-text">
+                <h4>Phone</h4>
+                <p><a href="https://wa.me/201028245377" target="_blank" style="color: var(--text-secondary);">+201028245377</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📍</div>
+              <div class="contact-item-text">
+                <h4>Location</h4>
+                <p>Egypt</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">💼</div>
+              <div class="contact-item-text">
+                <h4>Availability</h4>
+                <p>Open for Freelance & Full-time</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://github.com/Abdelrhmanpuyol5" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/abdelrhman-hesham-508648248/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://x.com/GhostofCyberia" target="_blank" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal-right" id="contactForm" action="https://formsubmit.co/abdelrhmanhesham2020@outlook.com" method="POST">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_subject" value="New Message from Ghost Of Cyberia Portfolio!">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project Inquiry / Security Audit">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me about your project or security needs..." required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p class="footer-text">
+        &copy; 2026 <span class="neon">Ghost Of Cyberia</span>. Engineered with ☕ &amp; 🔒
+      </p>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
